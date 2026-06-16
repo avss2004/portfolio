@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Akella Venkata SeshaSai, a Computer Science student focused on machine learning, computer vision, biometric authentication, and secure software systems."
+    />
+    <title>Akella Venkata SeshaSai | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Akella Venkata SeshaSai home">
+        <span>AVSS</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <video class="hero-video-bg" autoplay muted loop playsinline aria-hidden="true">
+          <source src="assets/intro.mp4" type="video/mp4" />
+        </video>
+        <video class="hero-video-main" autoplay muted loop playsinline poster="assets/profile.jpg">
+          <source src="assets/intro.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Computer Science Engineer</p>
+          <h1>Akella Venkata SeshaSai</h1>
+          <p class="hero-copy">
+            Building machine learning, computer vision, and secure authentication solutions with Python,
+            C++, JavaScript, and practical engineering discipline.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="mailto:akellavenkataseshasai@gmail.com">Email Me</a>
+          </div>
+        </div>
+        <div class="hero-controls" aria-label="Video controls">
+          <button class="glass-control" type="button" data-video-toggle="play" aria-label="Pause intro video">
+            Pause
+          </button>
+          <button class="glass-control" type="button" data-video-toggle="mute" aria-label="Unmute intro video">
+            Sound
+          </button>
+        </div>
+        <button class="sound-badge" type="button" data-video-toggle="mute" aria-label="Tap for sound">
+          Tap for sound
+        </button>
+      </section>
+
+      <section class="section intro-section" id="about">
+        <div class="intro-heading">
+          <p class="section-kicker">About</p>
+          <h2>Focused on intelligent, secure systems.</h2>
+        </div>
+        <div class="intro-profile">
+          <figure class="profile-photo">
+            <img src="assets/profile.jpg" alt="Portrait of Akella Venkata SeshaSai" />
+          </figure>
+          <div class="intro-copy">
+            <p>
+              I am a B.Tech Computer Science and Engineering student at SRM Institute of Science and
+              Technology with a CGPA of 8.51/10. My work spans machine learning, biometric verification,
+              object detection, data preprocessing, and secure mobile banking concepts.
+            </p>
+            <p>
+              I enjoy solving practical problems with strong fundamentals in data structures, DBMS,
+              operating systems, computer networks, and software engineering.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-band" aria-label="Profile highlights">
+        <div>
+          <strong>8.51/10</strong>
+          <span>Current CGPA</span>
+        </div>
+        <div>
+          <strong>2025</strong>
+          <span>Nokia Hackathon Winner</span>
+        </div>
+        <div>
+          <strong>ML + CV</strong>
+          <span>Primary Focus</span>
+        </div>
+        <div>
+          <strong>2026</strong>
+          <span>B.Tech Graduation</span>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-heading">
+          <p class="section-kicker">Skills</p>
+          <h2>Technical toolkit</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <h3>Languages</h3>
+            <p>Python, C++, Java, SQL, JavaScript, C</p>
+          </article>
+          <article class="skill-card">
+            <h3>Core CS</h3>
+            <p>Data Structures and Algorithms, OOP, DBMS, OS, Computer Networks, SDLC</p>
+          </article>
+          <article class="skill-card">
+            <h3>Tools</h3>
+            <p>Git, GitHub, VS Code, Streamlit, SQLite, Jupyter Notebook, Google Colab</p>
+          </article>
+          <article class="skill-card">
+            <h3>Libraries</h3>
+            <p>OpenCV, NumPy, Pandas, Scikit-learn</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section muted-section" id="projects">
+        <div class="section-heading">
+          <p class="section-kicker">Projects</p>
+          <h2>Selected work</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="project-tag">Biometric Security</span>
+            <h3>Hybrid Facial and Voice Biometric Verification</h3>
+            <p>
+              Built a multimodal authentication system combining facial recognition and voice verification
+              to improve secure banking access control.
+            </p>
+            <ul>
+              <li>Implemented face verification and voice feature analysis workflows.</li>
+              <li>Designed a hybrid security architecture to reduce unauthorized access.</li>
+              <li>Worked on preprocessing, feature extraction, and verification pipelines.</li>
+            </ul>
+            <p class="tech">Python, CNN, Computer Vision, Voice Processing</p>
+          </article>
+
+          <article class="project-card">
+            <span class="project-tag">Deep Learning</span>
+            <h3>Multimodal Fusion for Person Authentication</h3>
+            <p>
+              Developed a biometric authentication system using fingerprint and hand vein images with
+              CNN-based multimodal fusion.
+            </p>
+            <ul>
+              <li>Built image preprocessing and classification pipelines.</li>
+              <li>Applied feature extraction for secure authentication.</li>
+              <li>Improved reliability through multimodal biometric data fusion.</li>
+            </ul>
+            <p class="tech">Python, CNN, OpenCV, Deep Learning, Image Processing</p>
+          </article>
+
+          <article class="project-card">
+            <span class="project-tag">Machine Learning</span>
+            <h3>Crop Prediction Using ML</h3>
+            <p>
+              Created a crop recommendation system using Random Forest and Decision Tree models for
+              agricultural decision support.
+            </p>
+            <ul>
+              <li>Performed preprocessing, model training, and evaluation.</li>
+              <li>Built an interactive Streamlit interface for crop recommendations.</li>
+              <li>Applied ML methods to analyze agricultural datasets.</li>
+            </ul>
+            <p class="tech">Python, Scikit-learn, Streamlit, Machine Learning</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section timeline-section" id="experience">
+        <div class="section-heading">
+          <p class="section-kicker">Experience</p>
+          <h2>Learning by building</h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div>
+              <p class="timeline-date">Nov 2025 - Present</p>
+              <h3>Machine Learning Intern - Mirafra Technologies</h3>
+              <p class="timeline-location">Bangalore, India</p>
+              <ul>
+                <li>Worked on YOLO-based object detection workflows for computer vision applications.</li>
+                <li>Handled image preprocessing, annotation, dataset management, and evaluation tasks.</li>
+                <li>Used Python, OpenCV, and C++ for experimentation and performance analysis.</li>
+                <li>Collaborated on debugging, testing, and solution validation.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div>
+              <p class="timeline-date">2022 - 2026</p>
+              <h3>B.Tech in Computer Science and Engineering</h3>
+              <p class="timeline-location">SRM Institute of Science and Technology, Chennai</p>
+              <p>CGPA: 8.51/10</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section achievements-section">
+        <div class="section-heading">
+          <p class="section-kicker">Achievements and Certifications</p>
+          <h2>Credentials that back the work</h2>
+        </div>
+        <div class="split-layout">
+          <article>
+            <h3>Nokia "Accelerate Her in Tech" Hackathon Grand Finale Winner</h3>
+            <p>
+              Won the 2025 grand finale for Secure Mobile Banking via AANF, a 5G-powered banking
+              simulation using SIM/eSIM-based seamless login and AKMA-based authentication.
+            </p>
+          </article>
+          <article>
+            <h3>Certifications</h3>
+            <ul class="compact-list">
+              <li>Machine Learning - NPTEL</li>
+              <li>Oracle Cloud Infrastructure - Oracle</li>
+              <li>Oracle Application Express - Oracle</li>
+              <li>Introduction to Java - Coursera</li>
+              <li>Computer Graphics with Modern OpenGL and C++ - Udemy</li>
+              <li>Networking Basics - Cisco Networking Academy</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2>Let us build something useful.</h2>
+          <p>
+            Open to internships, entry-level software roles, machine learning projects, and secure
+            application development opportunities.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:akellavenkataseshasai@gmail.com">akellavenkataseshasai@gmail.com</a>
+          <a href="tel:+917330694369">+91 7330694369</a>
+          <a href="https://linkedin.com/in/akella-venkata-sesha-sai-61224a263" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/avss2004" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://leetcode.com/u/sa6336/" target="_blank" rel="noreferrer">LeetCode</a>
+          <a href="https://hackerrank.com/profile/sa6336" target="_blank" rel="noreferrer">HackerRank</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Designed for GitHub and Vercel deployment.</p>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
